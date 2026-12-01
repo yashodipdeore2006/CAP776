@@ -13,6 +13,7 @@ CAP776/
 │   ├── CAP776_Major_Project_Season_2_complete.ipynb
 │   └── README.md
 ├── docs/
+│   ├── CAP776_Major_Project_Report.md
 │   ├── PROJECT_OVERVIEW.md
 │   └── METHODOLOGY_AND_REPRODUCIBILITY.md
 ├── outputs/
@@ -21,6 +22,12 @@ CAP776/
 ├── requirements.txt
 └── .gitignore
 ```
+
+## Project report
+
+The six-section major project report is available at [docs/CAP776_Major_Project_Report.md](docs/CAP776_Major_Project_Report.md). It follows the provided sample report structure and documents the implemented architecture, data audit, nine indices, comparisons, visual portfolio, statistical methods, diagnostic findings, SMART actions and reproducibility.
+
+**Report status:** results-ready draft. The recording window ends on 4 December 2026. Replace marked result cells with the outputs from a clean notebook run after that date before final academic submission. The sample report's identity and illustrative figures have not been copied.
 
 ## Setup and execution
 
