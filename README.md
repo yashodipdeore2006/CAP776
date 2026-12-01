@@ -48,3 +48,7 @@ The notebook detects the project root whether the kernel starts in the repositor
 ## Interpretation
 
 The PAI composite and its component weights are project-defined implementation assumptions. They are not a clinically validated or universal wellbeing score. Review `docs/METHODOLOGY_AND_REPRODUCIBILITY.md` before interpreting the results.
+
+## Troubleshooting missing Python imports
+
+If VS Code reports missing `scipy` or `reportlab` imports, create the project `.venv`, install `requirements.txt`, and select that same interpreter for both Pylance and the notebook kernel. See [docs/ENVIRONMENT_SETUP.md](docs/ENVIRONMENT_SETUP.md) for the exact PowerShell commands.
