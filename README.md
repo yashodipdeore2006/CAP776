@@ -1,5 +1,43 @@
 # CAP776 — Major Project: My Data, My Story (Season 2)
 
-A notebook-led analysis project. The source workbook is stored in `data/`, and the executable analysis notebook is stored in `src/`. See `docs/` for the project overview and reproducibility notes.
+A reproducible notebook-led analysis of a 110-day personal activity log. The project audits source records, calculates the project-defined PAI composite and component indices, compares time periods and day types, analyses correlations and outliers, generates visualisations, and exports a structured PDF report.
 
-Run from the repository root: install `requirements.txt`, launch Jupyter, and open `src/CAP776_Major_Project_Season_2_complete.ipynb`.
+## Repository layout
+
+```text
+CAP776/
+├── data/
+│   ├── 12620514.xlsx
+│   └── README.md
+├── src/
+│   ├── CAP776_Major_Project_Season_2_complete.ipynb
+│   └── README.md
+├── docs/
+│   ├── PROJECT_OVERVIEW.md
+│   └── METHODOLOGY_AND_REPRODUCIBILITY.md
+├── outputs/
+│   └── .gitkeep
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+## Setup and execution
+
+1. Clone the repository and check out `feat/major-project-season-2`.
+2. Create a Python 3.10+ virtual environment.
+3. Install dependencies: `pip install -r requirements.txt`.
+4. Launch Jupyter from the repository root: `jupyter lab`.
+5. Open `src/CAP776_Major_Project_Season_2_complete.ipynb` and select **Kernel → Restart Kernel and Run All**.
+
+The notebook detects the project root whether the kernel starts in the repository root or `src/`. It reads `data/12620514.xlsx` without modifying the workbook and writes generated tables, charts and the PDF report to `outputs/`.
+
+## Analysis window
+
+- Overall: 17 August 2026 – 4 December 2026 (110 calendar days).
+- Phase 1: 17 August – 21 September 2026 (36 days).
+- Phase 2: 22 September – 4 December 2026 (74 days).
+
+## Interpretation
+
+The PAI composite and its component weights are project-defined implementation assumptions. They are not a clinically validated or universal wellbeing score. Review `docs/METHODOLOGY_AND_REPRODUCIBILITY.md` before interpreting the results.

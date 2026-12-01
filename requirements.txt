@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+openpyxl
+Pillow
+reportlab
+IPython
+notebook
+jupyterlab
